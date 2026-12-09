@@ -76,4 +76,4 @@ python ticket_classifier.py
 | `console_output.txt` | The full terminal output of the run used in `results.md` |
 | `requirements.txt` | Pinned library versions |
 
-The graded submission was `mohamed-ashraf-a14.zip` with the first four files. `support_tickets.csv` is course material and is not included here.
+The LMS submission is `mohamed-ashraf-a14.zip` with the first four files. `support_tickets.csv` is course material and is not included here.
