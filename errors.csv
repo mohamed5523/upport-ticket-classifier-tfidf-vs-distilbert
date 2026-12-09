@@ -1,0 +1,16 @@
+﻿text,true_label,predicted_label,confidence,error_type
+Tracking shows no movement for four days,delivery,technical,0.3696,shared vocabulary
+I cannot sign in to my account,technical,billing,0.3679,"clear ticket, model undertrained"
+Please update the tax number on my invoice,billing,technical,0.3611,shared vocabulary
+The box arrived crushed with a broken screen,delivery,technical,0.357,"clear ticket, model undertrained"
+My promo code did not reduce the price,billing,technical,0.3565,"clear ticket, model undertrained"
+My order went to another city,delivery,billing,0.3556,"clear ticket, model undertrained"
+The invoice has a wrong total,billing,technical,0.355,"clear ticket, model undertrained"
+I received the wrong product in the box,delivery,billing,0.3516,"clear ticket, model undertrained"
+Please change my delivery date,delivery,technical,0.3482,"clear ticket, model undertrained"
+The bill shows an item I did not buy,billing,technical,0.3474,"clear ticket, model undertrained"
+Marked delivered but nothing came,delivery,technical,0.3455,"clear ticket, model undertrained"
+My package is a week late,delivery,billing,0.3416,"clear ticket, model undertrained"
+Delivery to my office failed twice,delivery,billing,0.341,"clear ticket, model undertrained"
+The driver never called before arriving,delivery,billing,0.3399,"clear ticket, model undertrained"
+The courier delivered to the wrong address,delivery,technical,0.3351,"clear ticket, model undertrained"
